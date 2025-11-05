@@ -34,8 +34,8 @@ wss.on("connection", (socket)=>{
         }
     })
 
-    socket.on("close", ()=>{
-        allSockets = allSockets.filter(x => x.socket!=socket);
-    })
+    // socket.on("disconnect", ()=>{
+    //     allSockets = allSockets.filter(x => x.socket!=socket);
+    // })
 
 })
